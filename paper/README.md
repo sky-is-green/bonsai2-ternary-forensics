@@ -5,13 +5,12 @@ study, converted from the repository docs.
 
 ## Build
 
-The paper is built with any LaTeX toolchain that can run BibTeX. A
-`tectonic` binary is installed at `~/.local/bin/tectonic` on this machine:
+The paper builds with `tectonic` or any LaTeX toolchain that can run BibTeX.
 
 ```sh
 cd paper
-~/.local/bin/tectonic -X compile main.tex    # -> main.pdf   (anonymized TMLR submission)
-~/.local/bin/tectonic -X compile public.tex  # -> public.pdf (named preprint, repo link)
+tectonic -X compile main.tex    # -> main.pdf   (anonymized TMLR submission)
+tectonic -X compile public.tex  # -> public.pdf (named preprint, repo link)
 ```
 
 Overleaf works too: zip this directory (including `tmlr.sty`, `tmlr.bst`,
@@ -33,7 +32,7 @@ Overleaf works too: zip this directory (including `tmlr.sty`, `tmlr.bst`,
 - Never mention `sky-is-green`, the repository URL, or the HF thread in text
   that is shared by both builds. Add such links only inside the `\ifpublic`
   branch in `main.tex` or via `\coderef` in public mode.
-- The supplementary ZIP must be anonymized separately (see `SUBMISSION.md`).
+- The private submission checklist and supplementary-ZIP notes are kept outside this public repository.
 
 ## Content provenance
 

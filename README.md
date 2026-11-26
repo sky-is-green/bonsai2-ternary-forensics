@@ -18,6 +18,8 @@ ThakiCloud, and it redistributes no model weights. The public write-up and
 discussion thread: [Prism model page, discussion
 #62](https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf/discussions/62).
 
+**Hugging Face dataset:** https://huggingface.co/datasets/SkyIsNotGreen/bonsai2-ternary-forensics
+
 ## Findings at a glance
 
 - **The format is not the secret.** The GGUF declares its own blockwise
@@ -74,7 +76,8 @@ going. The paths it produced, in order:
 1. [`docs/WHITEPAPER.md`](docs/WHITEPAPER.md) — the full dense-forensics write-up.
 2. [`docs/FORENSIC-ARCHIVE.md`](docs/FORENSIC-ARCHIVE.md) — the settled Mirror-Descent question.
 3. [`docs/FAILURES.md`](docs/FAILURES.md) — every falsified route, with evidence and revisit cost.
-4. **The MoE extension moved to its own repository:** [`sky-is-green/scion`](https://github.com/sky-is-green/scion) — harness, port decisions, serving experiments, release docs and its own negative register. Reference release: [`Scion-35B-A3B`](https://huggingface.co/SkyIsNotGreen/Scion-35B-A3B) (11.34 GB / 2.61 bpw). The write-up split with it (`scion/docs/MOE-EXTENSION.md`).
+4. [`paper/README.md`](paper/README.md) — TMLR manuscript source and public preprint build.
+5. **The MoE extension moved to its own repository:** [`sky-is-green/scion`](https://github.com/sky-is-green/scion) — harness, port decisions, serving experiments, release docs and its own negative register. Reference release: [`Scion-35B-A3B`](https://huggingface.co/SkyIsNotGreen/Scion-35B-A3B) (11.34 GB / 2.61 bpw). The write-up split with it (`scion/docs/MOE-EXTENSION.md`).
 
 The full documentation index is [`docs/README.md`](docs/README.md); the
 Gate-1/2/3 reports are in [`research/`](research/).
@@ -91,6 +94,7 @@ scripts/pilot/           block-wise KD and data-selection pilots; the DSpark
 scripts/eval_llama_server.py  standalone smoke / perplexity evaluation
 tests/ternary/           offline test suite (synthetic tensors; no downloads)
 docs/                    write-ups and decision records; start at docs/README.md
+hf/README.md             Hugging Face dataset card
 research/                Gate-1/2/3 write-ups
 configs/                 run configs, pinned model registry
 ```

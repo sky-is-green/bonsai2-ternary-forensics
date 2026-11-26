@@ -4,7 +4,11 @@ Every document in this folder, grouped by what you are looking for.  The
 [repository README](../README.md) has the short version, the findings, and the
 reproduction commands.
 
-## Start here
+**Status:** *settled* means the primary record; *working* means provenance, planning or
+an open thread; *shelved* means inactive; *moved* means the track now lives in
+[scion](https://github.com/sky-is-green/scion).
+
+## Start here (settled)
 
 | document | what it is |
 |---|---|
@@ -12,7 +16,7 @@ reproduction commands.
 | [FORENSIC-ARCHIVE.md](FORENSIC-ARCHIVE.md) | The settled Mirror-Descent question: what Bonsai 2's recipe is, and is not |
 | [FAILURES.md](FAILURES.md) | Failure register: every falsified route, with evidence and revisit cost |
 
-## Mixture-of-Experts extension → moved
+## Mixture-of-Experts extension (moved)
 
 The MoE track now lives in its own repository: **`sky-is-green/scion`** —
 reference release [`Scion-35B-A3B`](https://huggingface.co/SkyIsNotGreen/Scion-35B-A3B)
@@ -22,7 +26,7 @@ reference release [`Scion-35B-A3B`](https://huggingface.co/SkyIsNotGreen/Scion-3
 write-up (`MOE-EXTENSION.md`), the port decisions, the serving experiments and
 the track's negative register moved with it.
 
-## Format, quantizer, and gates
+## Format, quantizer, and gates (settled + working)
 
 | document | what it is |
 |---|---|
@@ -36,7 +40,7 @@ the track's negative register moved with it.
 | [../research/gate2-rtn-quality.md](../research/gate2-rtn-quality.md) | Quality cost of the 8% trit residual (RTN artifact vs released PQ2_0) |
 | [../research/gate3-qat-verdict.md](../research/gate3-qat-verdict.md) | Is the trit residual a quantizer trick or trained weights? |
 
-## Scaling, registry, and reproducibility
+## Scaling, registry, and reproducibility (working)
 
 | document | what it is |
 |---|---|
@@ -47,7 +51,7 @@ the track's negative register moved with it.
 | [QWEN35-PORT-DECISION](https://github.com/sky-is-green/scion/blob/main/docs/QWEN35-PORT-DECISION.md) | Qwen3.5/Qwen3.8 (`qwen3_5_moe`) architecture port decision — moved to [scion](https://github.com/sky-is-green/scion) |
 | [RECIPE-LEDGER.md](RECIPE-LEDGER.md) | ~50 pilot runs categorised by lever, so they are not re-derived |
 
-## Context
+## Context (settled)
 
 | document | what it is |
 |---|---|
@@ -66,3 +70,10 @@ the track's negative register moved with it.
 
 The shelving decision and the negative result are recorded in the commit log;
 draft artifacts are not committed.
+
+## Paper
+
+| document | what it is |
+|---|---|
+| [../paper/README.md](../paper/README.md) | TMLR manuscript source, build instructions, and figure provenance |
+| [../paper/public.tex](../paper/public.tex) | named public preprint build |

@@ -16,7 +16,7 @@ multi-GB and `/tmp` is a RAM-backed tmpfs; the script refuses tmpfs unless
 PY=$HOME/.unsloth/studio/unsloth_studio/bin/python
 PYTHONPATH=. HF_HUB_OFFLINE=1 $PY scripts/pilot/export_roundtrip.py \
     --checkpoint artifacts/rmd/wiki-conv-0.6B/student-best.pt \
-    --out /home/$USER/rt/parity-0.6b/model.gguf
+    --out artifacts/parity-0.6b/model.gguf
 ```
 
 ## Results (2026-09-24)
